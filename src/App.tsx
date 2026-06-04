@@ -3,6 +3,7 @@ import LoginPage from "./pages/LoginPage";
 import RegisterPage from "./pages/RegisterPage";
 import ProtectedRoute from "./components/ProtectedRoute";
 import StudentDashboard from "./pages/StudentDashboard";
+import InstructorDashboard from "./pages/InstructorDashboard";
 
 function App() {
   return (
@@ -20,10 +21,7 @@ function App() {
 
       <Route path="/instructor/dashboard" element={
         <ProtectedRoute allowedRoles={["instructor"]}>
-          <div className="p-8">
-            <h1 className="text-2xl font-bold">Instructor Dashboard</h1>
-            <p>Coming soon...</p>
-          </div>
+          <InstructorDashboard />
         </ProtectedRoute>
       } />
 
