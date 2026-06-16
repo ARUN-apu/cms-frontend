@@ -4,6 +4,8 @@ import RegisterPage from "./pages/RegisterPage";
 import ProtectedRoute from "./components/ProtectedRoute";
 import StudentDashboard from "./pages/StudentDashboard";
 import InstructorDashboard from "./pages/InstructorDashboard";
+import AdminDashboard from "./pages/AdminDashboard";
+
 
 function App() {
   return (
@@ -27,10 +29,7 @@ function App() {
 
       <Route path="/admin/dashboard" element={
         <ProtectedRoute allowedRoles={["admin"]}>
-          <div className="p-8">
-            <h1 className="text-2xl font-bold">Admin Dashboard</h1>
-            <p>Coming soon...</p>
-          </div>
+          <AdminDashboard />
         </ProtectedRoute>
       } />
 
