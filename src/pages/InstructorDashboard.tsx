@@ -186,7 +186,7 @@ function InstructorDashboard() {
                             <p className="text-sm text-gray-600 mb-4">{course.description}</p>
                             <div className="flex justify-between items-center">
                                 <span className="text-sm text-gray-500">
-                                    {course.enrolledStudents.length} students
+                                    {course.enrolledStudents?.length ?? 0} students
                                 </span>
                                 <button
                                     onClick={() => handleDelete(course._id)}
