@@ -2,6 +2,10 @@ import { Routes, Route, Navigate } from "react-router-dom";
 import LoginPage from "./pages/LoginPage";
 import RegisterPage from "./pages/RegisterPage";
 import ProtectedRoute from "./components/ProtectedRoute";
+import StudentDashboard from "./pages/StudentDashboard";
+import InstructorDashboard from "./pages/InstructorDashboard";
+import AdminDashboard from "./pages/AdminDashboard";
+
 
 function App() {
   return (
@@ -12,29 +16,20 @@ function App() {
 
       <Route path="/student/dashboard" element={
         <ProtectedRoute allowedRoles={["student"]}>
-          <div className="p-8">
-            <h1 className="text-2xl font-bold">Student Dashboard</h1>
-            <p>Coming soon...</p>
-          </div>
+          <StudentDashboard />
         </ProtectedRoute>
       } />
 
 
       <Route path="/instructor/dashboard" element={
         <ProtectedRoute allowedRoles={["instructor"]}>
-          <div className="p-8">
-            <h1 className="text-2xl font-bold">Instructor Dashboard</h1>
-            <p>Coming soon...</p>
-          </div>
+          <InstructorDashboard />
         </ProtectedRoute>
       } />
 
       <Route path="/admin/dashboard" element={
         <ProtectedRoute allowedRoles={["admin"]}>
-          <div className="p-8">
-            <h1 className="text-2xl font-bold">Admin Dashboard</h1>
-            <p>Coming soon...</p>
-          </div>
+          <AdminDashboard />
         </ProtectedRoute>
       } />
 
